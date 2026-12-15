@@ -4,7 +4,7 @@ Protótipo web navegável de alta fidelidade de uma plataforma SaaS B2B de gover
 
 ## Como explorar
 
-Abra `index.html` em um navegador moderno ou visite o site publicado pelo GitHub Pages. Na tela de acesso, clique em **Entrar na demonstração**. Não é necessário fornecer credenciais reais.
+[Abra a demonstração no GitHub Pages](https://emersonsalles357.github.io/cybertech-prototipo/) ou execute `index.html` em um navegador moderno. Na tela de acesso, clique em **Entrar na demonstração** para explorar o protótipo sem credenciais.
 
 O protótipo inclui visão geral de governança, catálogo de IA, políticas de segurança, alertas fictícios, relatórios e auditoria, treinamento e planos de serviço. A navegação, filtros, diálogos, estados simulados e exportações de CSV funcionam no navegador. É possível restaurar os dados originais pelo menu **Reiniciar demonstração**.
 
